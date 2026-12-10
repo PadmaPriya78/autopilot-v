@@ -1,0 +1,5 @@
+.env
+results.csv
+audit.jsonl
+__pycache__/
+.pytest_cache/
